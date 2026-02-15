@@ -1,0 +1,2 @@
+# appcore
+core app
